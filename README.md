@@ -2,6 +2,7 @@
 ## Road Condition Intelligence System (RCIS)
 
 
+<<<<<<< HEAD
 ## 1. Product scope
 
 ### Product statement
@@ -147,3 +148,167 @@ Do not commit large raw datasets, secrets, `.env` files, or unlicensed video/dat
 - **Map:** Leaflet with OpenStreetMap tiles and visible attribution.
 
 Render free web services sleep after 15 minutes without inbound traffic and have an ephemeral filesystem; local SQLite data can be lost on restart, redeploy or sleep. Do not use a local SQLite file as the deployed persistent database. Supabase Free projects can pause after a week of low activity, so test the service before judging and keep a demo fallback. Vercel Hobby is intended for personal/non-commercial use; check its terms if the project is commercialised.
+=======
+# RCIS - Road Condition Intelligence System
+
+RCIS is a prototype system that uses vehicle sensor data and GPS
+telemetry to identify potential road-surface anomalies.
+
+The system processes accelerometer data, classifies sensor windows,
+aggregates observations and presents road-condition information
+through a map-based dashboard.
+
+## Project Objectives
+
+- Process labelled vehicle sensor datasets.
+- Identify potential road-surface anomalies.
+- Evaluate machine learning classification performance.
+- Store and retrieve observations through a REST API.
+- Visualise observations and road-segment summaries.
+- Demonstrate offline event queueing and batch synchronisation.
+
+## Technology Stack
+
+### Backend
+- Python
+- FastAPI
+- SQLAlchemy
+- PostgreSQL
+
+### Machine Learning
+- NumPy
+- Pandas
+- SciPy
+- Scikit-learn
+- Joblib
+
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- Leaflet
+- OpenStreetMap
+
+## Repository Structure
+
+```text
+rcis/
+├── backend/
+│   └── app/
+│       ├── routes/
+│       ├── services/
+│       ├── config.py
+│       └── main.py
+├── data/
+│   ├── raw/
+│   ├── annotations/
+│   ├── processed/
+│   ├── sample/
+│   └── README.md
+├── docs/
+├── frontend/
+│   ├── css/
+│   └── js/
+├── ml/
+│   ├── notebooks/
+│   ├── src/
+│   └── models/
+├── simulator/
+├── submission/
+├── tests/
+├── .env.example
+├── .gitignore
+├── pytest.ini
+└── requirements.txt
+```
+
+## Local Setup
+
+### 1. Clone the repository
+
+```bash
+git clone <REPOSITORY_URL>
+cd rcis
+```
+
+### 2. Create a virtual environment
+
+Windows:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+Linux/macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### 4. Configure environment variables
+
+Windows:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Linux/macOS:
+
+```bash
+cp .env.example .env
+```
+
+Update `.env` with the local database configuration.
+
+### 5. Start the API
+
+Run from the repository root:
+
+```bash
+uvicorn backend.app.main:app --reload
+```
+
+API:
+http://127.0.0.1:8000
+
+Interactive API documentation:
+http://127.0.0.1:8000/docs
+
+Health endpoint:
+http://127.0.0.1:8000/api/v1/health
+
+## Testing
+
+```bash
+pytest
+```
+
+## API
+
+Base path:
+
+`/api/v1`
+
+The complete API contract is maintained in:
+
+`docs/api_contract.md`
+
+## Data and Model Methodology
+
+Dataset sources, provenance, preprocessing, label mapping and
+model evaluation methodology are documented under `docs/`.
+
+## Project Status
+
+Development in progress.
+>>>>>>> 5953b84 (docs: update the root README and the api_contract.md)
