@@ -1,0 +1,131 @@
+# ==========================================
+# RCIS - Road Condition Intelligence System
+# ==========================================
+
+# ---- Environment variables and secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Python tooling ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ---- Jupyter notebooks ----
+.ipynb_checkpoints/
+
+# ---- Machine Learning ----
+# Trained models and large generated artefacts
+ml/models/*
+!ml/models/.gitkeep
+
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Keep only explicitly approved small model artefacts.
+# Remove individual ignore rules if a model must be version-controlled.
+
+# ---- Datasets ----
+# Raw external datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed datasets and generated features
+data/processed/*
+!data/processed/.gitkeep
+
+# Temporary downloads and archives
+data/downloads/
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Keep annotations and approved small samples
+# under data/annotations/ and data/sample/.
+
+# ---- Frontend / Node.js ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+.parcel-cache/
+.vite/
+.next/
+.nuxt/
+dist/
+coverage/
+
+# ---- Build and temporary files ----
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE and editor settings ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.sublime-workspace
+*.code-workspace
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Local databases ----
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- OS files ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
