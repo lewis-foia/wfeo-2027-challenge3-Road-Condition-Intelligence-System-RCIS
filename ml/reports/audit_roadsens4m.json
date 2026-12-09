@@ -1,0 +1,4354 @@
+{
+  "summary": {
+    "n_files": 101,
+    "n_files_by_group": {
+      "anomalies": 96,
+      "normal": 5
+    },
+    "total_rows": 616866,
+    "total_duration_h": 1.713236111111111,
+    "dt_median_overall": 0.009999999999999787,
+    "files_with_dt_max_gt_0p05": 0,
+    "files_with_non_monotonic": 0,
+    "annotation_label_counts": {
+      "Pothole": 113459,
+      "Bump": 171380
+    },
+    "skipped_non_session_files": [
+      {
+        "file": "99.csv",
+        "group": "anomalies",
+        "columns": [
+          "Dataset",
+          "Total Rows",
+          "Pothole Count",
+          "Bump Count",
+          "Clean Road Rows",
+          "Temperature (\u00b0C)",
+          "Humidity (%)",
+          "Cloud Cover (%)",
+          "Wind Speed (km/h)"
+        ]
+      }
+    ],
+    "distinct_schemas": [
+      {
+        "n_cols": 45,
+        "n_files": 96,
+        "example": "1.csv",
+        "columns": [
+          "seconds_elapsed",
+          "accelerometer_z",
+          "accelerometer_y",
+          "accelerometer_x",
+          "gravity_z",
+          "gravity_y",
+          "gravity_x",
+          "gyroscope_z",
+          "gyroscope_y",
+          "gyroscope_x",
+          "orientation_qz",
+          "orientation_qy",
+          "orientation_qx",
+          "orientation_qw",
+          "orientation_roll",
+          "orientation_pitch",
+          "orientation_yaw",
+          "magnetometer_z",
+          "magnetometer_y",
+          "magnetometer_x",
+          "compass_magneticBearing",
+          "barometer_relativeAltitude",
+          "barometer_pressure",
+          "location_verticalAccuracy",
+          "location_longitude",
+          "location_latitude",
+          "annotation_text",
+          "annotation_millisecond_press_duration",
+          "totalAcceleration_z",
+          "totalAcceleration_y",
+          "totalAcceleration_x",
+          "magnetometerUncalibrated_z",
+          "magnetometerUncalibrated_y",
+          "magnetometerUncalibrated_x",
+          "gyroscopeUncalibrated_z",
+          "gyroscopeUncalibrated_y",
+          "gyroscopeUncalibrated_x",
+          "accelerometerUncalibrated_z",
+          "accelerometerUncalibrated_y",
+          "accelerometerUncalibrated_x",
+          "GIS_Elevation",
+          "Temperature (\u00b0C)",
+          "Humidity (%)",
+          "Cloud Cover (%)",
+          "Wind Speed (km/h)"
+        ]
+      },
+      {
+        "n_cols": 41,
+        "n_files": 4,
+        "example": "9 - Normal Road.csv",
+        "columns": [
+          "seconds_elapsed",
+          "accelerometer_z",
+          "accelerometer_y",
+          "accelerometer_x",
+          "gravity_z",
+          "gravity_y",
+          "gravity_x",
+          "gyroscope_z",
+          "gyroscope_y",
+          "gyroscope_x",
+          "orientation_qz",
+          "orientation_qy",
+          "orientation_qx",
+          "orientation_qw",
+          "orientation_roll",
+          "orientation_pitch",
+          "orientation_yaw",
+          "magnetometer_z",
+          "magnetometer_y",
+          "magnetometer_x",
+          "compass_magneticBearing",
+          "barometer_relativeAltitude",
+          "barometer_pressure",
+          "totalAcceleration_z",
+          "totalAcceleration_y",
+          "totalAcceleration_x",
+          "magnetometerUncalibrated_z",
+          "magnetometerUncalibrated_y",
+          "magnetometerUncalibrated_x",
+          "gyroscopeUncalibrated_z",
+          "gyroscopeUncalibrated_y",
+          "gyroscopeUncalibrated_x",
+          "accelerometerUncalibrated_z",
+          "accelerometerUncalibrated_y",
+          "accelerometerUncalibrated_x",
+          "GIS_Elevation",
+          "Temperature (\u00b0C)",
+          "Humidity (%)",
+          "Cloud Cover (%)",
+          "Wind Speed (km/h)",
+          "annotation_millisecond_press_duration"
+        ]
+      },
+      {
+        "n_cols": 42,
+        "n_files": 1,
+        "example": "87 - Normal Road.csv",
+        "columns": [
+          "seconds_elapsed",
+          "accelerometer_z",
+          "accelerometer_y",
+          "accelerometer_x",
+          "gravity_z",
+          "gravity_y",
+          "gravity_x",
+          "gyroscope_z",
+          "gyroscope_y",
+          "gyroscope_x",
+          "orientation_qz",
+          "orientation_qy",
+          "orientation_qx",
+          "orientation_qw",
+          "orientation_roll",
+          "orientation_pitch",
+          "orientation_yaw",
+          "magnetometer_z",
+          "magnetometer_y",
+          "magnetometer_x",
+          "compass_magneticBearing",
+          "barometer_relativeAltitude",
+          "barometer_pressure",
+          "location_latitude",
+          "totalAcceleration_z",
+          "totalAcceleration_y",
+          "totalAcceleration_x",
+          "magnetometerUncalibrated_z",
+          "magnetometerUncalibrated_y",
+          "magnetometerUncalibrated_x",
+          "gyroscopeUncalibrated_z",
+          "gyroscopeUncalibrated_y",
+          "gyroscopeUncalibrated_x",
+          "accelerometerUncalibrated_z",
+          "accelerometerUncalibrated_y",
+          "accelerometerUncalibrated_x",
+          "GIS_Elevation",
+          "Temperature (\u00b0C)",
+          "Humidity (%)",
+          "Cloud Cover (%)",
+          "Wind Speed (km/h)",
+          "annotation_millisecond_press_duration"
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "file": "1.csv",
+      "group": "anomalies",
+      "rows": 2166,
+      "n_columns": 45,
+      "duration_s": 21.65,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.082442284,
+      "gravity_mag_median": 9.806649868715116,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3746346,
+        24.374953
+      ],
+      "lon_range": [
+        88.6042056,
+        88.6043374
+      ],
+      "annotation_rows": 1640,
+      "annotation_counts": {
+        "Pothole": 1640
+      },
+      "press_ms_median": 66.5,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "2.csv",
+      "group": "anomalies",
+      "rows": 1111,
+      "n_columns": 45,
+      "duration_s": 11.1,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.516111374,
+      "gravity_mag_median": 9.806649893982426,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3732399,
+        24.3732946
+      ],
+      "lon_range": [
+        88.5311182,
+        88.5313747
+      ],
+      "annotation_rows": 991,
+      "annotation_counts": {
+        "Bump": 991
+      },
+      "press_ms_median": 128.0,
+      "press_ms_max": 128.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "4.csv",
+      "group": "anomalies",
+      "rows": 2549,
+      "n_columns": 45,
+      "duration_s": 25.48,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.605899811,
+      "gravity_mag_median": 9.806649630221184,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3735071,
+        24.3736326
+      ],
+      "lon_range": [
+        88.5332858,
+        88.5345526
+      ],
+      "annotation_rows": 2088,
+      "annotation_counts": {
+        "Bump": 2021,
+        "Pothole": 67
+      },
+      "press_ms_median": 66.0,
+      "press_ms_max": 121.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "5.csv",
+      "group": "anomalies",
+      "rows": 4030,
+      "n_columns": 45,
+      "duration_s": 40.29,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.98164463,
+      "gravity_mag_median": 9.806649461903401,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3733183,
+        24.3734731
+      ],
+      "lon_range": [
+        88.5316517,
+        88.5331881
+      ],
+      "annotation_rows": 1553,
+      "annotation_counts": {
+        "Bump": 64,
+        "Pothole": 1489
+      },
+      "press_ms_median": 67.0,
+      "press_ms_max": 104.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "6.csv",
+      "group": "anomalies",
+      "rows": 7105,
+      "n_columns": 45,
+      "duration_s": 71.03999999999999,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.265844345,
+      "gravity_mag_median": 9.806649601246622,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.372874,
+        24.3737999
+      ],
+      "lon_range": [
+        88.534987,
+        88.5377924
+      ],
+      "annotation_rows": 2481,
+      "annotation_counts": {
+        "Pothole": 1287,
+        "Bump": 1194
+      },
+      "press_ms_median": 83.5,
+      "press_ms_max": 117.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "7.csv",
+      "group": "anomalies",
+      "rows": 8177,
+      "n_columns": 45,
+      "duration_s": 81.75999999999999,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 14.09605694,
+      "gravity_mag_median": 9.806649330045868,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3727672,
+        24.3749445
+      ],
+      "lon_range": [
+        88.5387422,
+        88.5442941
+      ],
+      "annotation_rows": 3272,
+      "annotation_counts": {
+        "Bump": 1970,
+        "Pothole": 1302
+      },
+      "press_ms_median": 98.0,
+      "press_ms_max": 182.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "8.csv",
+      "group": "anomalies",
+      "rows": 10196,
+      "n_columns": 45,
+      "duration_s": 101.95,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 10.58024359,
+      "gravity_mag_median": 9.806649696413295,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3749727,
+        24.3767112
+      ],
+      "lon_range": [
+        88.5443349,
+        88.5490992
+      ],
+      "annotation_rows": 5417,
+      "annotation_counts": {
+        "Bump": 5417
+      },
+      "press_ms_median": 67.0,
+      "press_ms_max": 123.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "10.csv",
+      "group": "anomalies",
+      "rows": 2695,
+      "n_columns": 45,
+      "duration_s": 26.94,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.256927133,
+      "gravity_mag_median": 9.80664996465922,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3737325,
+        24.3741291
+      ],
+      "lon_range": [
+        88.5618698,
+        88.562359
+      ],
+      "annotation_rows": 2174,
+      "annotation_counts": {
+        "Pothole": 421,
+        "Bump": 1753
+      },
+      "press_ms_median": 49.0,
+      "press_ms_max": 82.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "11.csv",
+      "group": "anomalies",
+      "rows": 1847,
+      "n_columns": 45,
+      "duration_s": 18.46,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.124431372,
+      "gravity_mag_median": 9.806649915493402,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.374114,
+        24.3742271
+      ],
+      "lon_range": [
+        88.5624548,
+        88.5628576
+      ],
+      "annotation_rows": 1504,
+      "annotation_counts": {
+        "Bump": 1504
+      },
+      "press_ms_median": 97.0,
+      "press_ms_max": 97.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "12.csv",
+      "group": "anomalies",
+      "rows": 2305,
+      "n_columns": 45,
+      "duration_s": 23.04,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 2.908334255,
+      "gravity_mag_median": 9.806649958333296,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3746688,
+        24.3757376
+      ],
+      "lon_range": [
+        88.562935,
+        88.5631005
+      ],
+      "annotation_rows": 1181,
+      "annotation_counts": {
+        "Bump": 1181
+      },
+      "press_ms_median": 99.0,
+      "press_ms_max": 132.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "13.csv",
+      "group": "anomalies",
+      "rows": 1722,
+      "n_columns": 45,
+      "duration_s": 17.21,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.269221306,
+      "gravity_mag_median": 9.806649879562748,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3748955,
+        24.3751616
+      ],
+      "lon_range": [
+        88.5970393,
+        88.5983518
+      ],
+      "annotation_rows": 435,
+      "annotation_counts": {
+        "Bump": 435
+      },
+      "press_ms_median": 92.0,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "14.csv",
+      "group": "anomalies",
+      "rows": 12860,
+      "n_columns": 45,
+      "duration_s": 128.59,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.156807899,
+      "gravity_mag_median": 9.806649737777494,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3763843,
+        24.3801974
+      ],
+      "lon_range": [
+        88.5887601,
+        88.5895542
+      ],
+      "annotation_rows": 1992,
+      "annotation_counts": {
+        "Pothole": 509,
+        "Bump": 1483
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "15.csv",
+      "group": "anomalies",
+      "rows": 3096,
+      "n_columns": 45,
+      "duration_s": 30.95,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.714001656,
+      "gravity_mag_median": 9.80664993391051,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3791502,
+        24.379622
+      ],
+      "lon_range": [
+        88.564463,
+        88.5645959
+      ],
+      "annotation_rows": 1636,
+      "annotation_counts": {
+        "Bump": 1636
+      },
+      "press_ms_median": 99.0,
+      "press_ms_max": 99.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "16.csv",
+      "group": "anomalies",
+      "rows": 5127,
+      "n_columns": 45,
+      "duration_s": 51.26,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.262223721,
+      "gravity_mag_median": 9.806649874586567,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3777688,
+        24.3784718
+      ],
+      "lon_range": [
+        88.5823176,
+        88.5841644
+      ],
+      "annotation_rows": 2815,
+      "annotation_counts": {
+        "Bump": 2815
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 103.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "17.csv",
+      "group": "anomalies",
+      "rows": 1816,
+      "n_columns": 45,
+      "duration_s": 18.15,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 11.55084372,
+      "gravity_mag_median": 9.806649832457708,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3811224,
+        24.3815324
+      ],
+      "lon_range": [
+        88.5870825,
+        88.587534
+      ],
+      "annotation_rows": 1199,
+      "annotation_counts": {
+        "Bump": 249,
+        "Pothole": 950
+      },
+      "press_ms_median": 80.0,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "18.csv",
+      "group": "anomalies",
+      "rows": 1698,
+      "n_columns": 45,
+      "duration_s": 16.97,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.340976477,
+      "gravity_mag_median": 9.80664992439489,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3818786,
+        24.3820635
+      ],
+      "lon_range": [
+        88.5854852,
+        88.5860258
+      ],
+      "annotation_rows": 296,
+      "annotation_counts": {
+        "Pothole": 296
+      },
+      "press_ms_median": 89.0,
+      "press_ms_max": 97.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "19.csv",
+      "group": "anomalies",
+      "rows": 2531,
+      "n_columns": 45,
+      "duration_s": 25.3,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.490356207,
+      "gravity_mag_median": 9.806649678904451,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3863028,
+        24.3879113
+      ],
+      "lon_range": [
+        88.5539162,
+        88.5572491
+      ],
+      "annotation_rows": 292,
+      "annotation_counts": {
+        "Bump": 292
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "20.csv",
+      "group": "anomalies",
+      "rows": 13474,
+      "n_columns": 45,
+      "duration_s": 134.73,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 13.797717571258543,
+      "gravity_mag_median": 9.806649794699684,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3868369,
+        24.3884775
+      ],
+      "lon_range": [
+        88.591581,
+        88.5947412
+      ],
+      "annotation_rows": 11053,
+      "annotation_counts": {
+        "Pothole": 4663,
+        "Bump": 6390
+      },
+      "press_ms_median": 98.5,
+      "press_ms_max": 117.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "21.csv",
+      "group": "anomalies",
+      "rows": 2216,
+      "n_columns": 45,
+      "duration_s": 22.15,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.506402969,
+      "gravity_mag_median": 9.80664987478502,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3898024,
+        24.3911353
+      ],
+      "lon_range": [
+        88.5961423,
+        88.5967632
+      ],
+      "annotation_rows": 477,
+      "annotation_counts": {
+        "Bump": 477
+      },
+      "press_ms_median": 99.5,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "22.csv",
+      "group": "anomalies",
+      "rows": 2553,
+      "n_columns": 45,
+      "duration_s": 25.52,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.324333191,
+      "gravity_mag_median": 9.806649526645035,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3932282,
+        24.3949356
+      ],
+      "lon_range": [
+        88.5699371,
+        88.5725309
+      ],
+      "annotation_rows": 410,
+      "annotation_counts": {
+        "Bump": 410
+      },
+      "press_ms_median": 78.5,
+      "press_ms_max": 82.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "23.csv",
+      "group": "anomalies",
+      "rows": 2434,
+      "n_columns": 45,
+      "duration_s": 24.330000000000002,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.4650352,
+      "gravity_mag_median": 9.806649923836236,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3616424,
+        24.3617562
+      ],
+      "lon_range": [
+        88.6268064,
+        88.6272734
+      ],
+      "annotation_rows": 1737,
+      "annotation_counts": {
+        "Pothole": 1737
+      },
+      "press_ms_median": 67.0,
+      "press_ms_max": 98.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "24.csv",
+      "group": "anomalies",
+      "rows": 5040,
+      "n_columns": 45,
+      "duration_s": 50.38999999999999,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.197329521,
+      "gravity_mag_median": 9.806649906135434,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3699086,
+        24.3709677
+      ],
+      "lon_range": [
+        88.6211343,
+        88.622918
+      ],
+      "annotation_rows": 3099,
+      "annotation_counts": {
+        "Bump": 2978,
+        "Pothole": 121
+      },
+      "press_ms_median": 83.0,
+      "press_ms_max": 121.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "25.csv",
+      "group": "anomalies",
+      "rows": 2349,
+      "n_columns": 45,
+      "duration_s": 23.48,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.442172289,
+      "gravity_mag_median": 9.806649928137116,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3695017,
+        24.3705147
+      ],
+      "lon_range": [
+        88.6024894,
+        88.6030162
+      ],
+      "annotation_rows": 453,
+      "annotation_counts": {
+        "Bump": 453
+      },
+      "press_ms_median": 74.5,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "26.csv",
+      "group": "anomalies",
+      "rows": 3557,
+      "n_columns": 45,
+      "duration_s": 35.559999999999995,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.260523319,
+      "gravity_mag_median": 9.80664993726365,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3720641,
+        24.3731421
+      ],
+      "lon_range": [
+        88.6029176,
+        88.6030697
+      ],
+      "annotation_rows": 2980,
+      "annotation_counts": {
+        "Pothole": 1499,
+        "Bump": 1481
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "27.csv",
+      "group": "anomalies",
+      "rows": 3346,
+      "n_columns": 45,
+      "duration_s": 33.449999999999996,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0005977286312014345,
+      "accel_abs_max": 5.846760035,
+      "gravity_mag_median": 9.80664989796871,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3737392,
+        24.3743354
+      ],
+      "lon_range": [
+        88.6031102,
+        88.6038985
+      ],
+      "annotation_rows": 1829,
+      "annotation_counts": {
+        "Bump": 1036,
+        "Pothole": 793
+      },
+      "press_ms_median": 98.5,
+      "press_ms_max": 117.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "28.csv",
+      "group": "anomalies",
+      "rows": 1631,
+      "n_columns": 45,
+      "duration_s": 16.3,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999998526,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.410929203,
+      "gravity_mag_median": 9.806649973281779,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3745449,
+        24.3746083
+      ],
+      "lon_range": [
+        88.6079242,
+        88.6085512
+      ],
+      "annotation_rows": 534,
+      "annotation_counts": {
+        "Pothole": 534
+      },
+      "press_ms_median": 116.5,
+      "press_ms_max": 133.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "29.csv",
+      "group": "anomalies",
+      "rows": 2931,
+      "n_columns": 45,
+      "duration_s": 29.3,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.632376671,
+      "gravity_mag_median": 9.806649951054835,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3744439,
+        24.3745457
+      ],
+      "lon_range": [
+        88.6067093,
+        88.6078089
+      ],
+      "annotation_rows": 665,
+      "annotation_counts": {
+        "Bump": 160,
+        "Pothole": 505
+      },
+      "press_ms_median": 115.0,
+      "press_ms_max": 119.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "30.csv",
+      "group": "anomalies",
+      "rows": 4270,
+      "n_columns": 45,
+      "duration_s": 42.69,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.581280708,
+      "gravity_mag_median": 9.806649912727192,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.375489,
+        24.376545
+      ],
+      "lon_range": [
+        88.6046002,
+        88.6051721
+      ],
+      "annotation_rows": 2387,
+      "annotation_counts": {
+        "Pothole": 1532,
+        "Bump": 855
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 132.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "31.csv",
+      "group": "anomalies",
+      "rows": 4270,
+      "n_columns": 45,
+      "duration_s": 42.69,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.581280708,
+      "gravity_mag_median": 9.806649912727192,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.375489,
+        24.376545
+      ],
+      "lon_range": [
+        88.6046002,
+        88.6051721
+      ],
+      "annotation_rows": 2387,
+      "annotation_counts": {
+        "Pothole": 1532,
+        "Bump": 855
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 132.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "32.csv",
+      "group": "anomalies",
+      "rows": 2561,
+      "n_columns": 45,
+      "duration_s": 25.6,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.554701805,
+      "gravity_mag_median": 9.806649765975187,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.384721,
+        24.3852672
+      ],
+      "lon_range": [
+        88.5497805,
+        88.55127
+      ],
+      "annotation_rows": 1759,
+      "annotation_counts": {
+        "Bump": 1759
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 84.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "33.csv",
+      "group": "anomalies",
+      "rows": 2189,
+      "n_columns": 45,
+      "duration_s": 21.88,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.198134422,
+      "gravity_mag_median": 9.806649924194403,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3750198,
+        24.3756749
+      ],
+      "lon_range": [
+        88.6219935,
+        88.6223581
+      ],
+      "annotation_rows": 525,
+      "annotation_counts": {
+        "Bump": 525
+      },
+      "press_ms_median": 91.5,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "34.csv",
+      "group": "anomalies",
+      "rows": 1283,
+      "n_columns": 45,
+      "duration_s": 12.82,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.943938017,
+      "gravity_mag_median": 9.806649836025612,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3757019,
+        24.3757169
+      ],
+      "lon_range": [
+        88.6224674,
+        88.6227833
+      ],
+      "annotation_rows": 791,
+      "annotation_counts": {
+        "Pothole": 791
+      },
+      "press_ms_median": 89.0,
+      "press_ms_max": 96.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "35.csv",
+      "group": "anomalies",
+      "rows": 906,
+      "n_columns": 45,
+      "duration_s": 9.05,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.588252068,
+      "gravity_mag_median": 9.806649922858227,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3757118,
+        24.3757212
+      ],
+      "lon_range": [
+        88.6228617,
+        88.6230562
+      ],
+      "annotation_rows": 462,
+      "annotation_counts": {
+        "Pothole": 462
+      },
+      "press_ms_median": 64.5,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "36.csv",
+      "group": "anomalies",
+      "rows": 2351,
+      "n_columns": 45,
+      "duration_s": 23.5,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.642657995,
+      "gravity_mag_median": 9.806649744195823,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3757369,
+        24.3757565
+      ],
+      "lon_range": [
+        88.6251935,
+        88.6258612
+      ],
+      "annotation_rows": 1734,
+      "annotation_counts": {
+        "Pothole": 1734
+      },
+      "press_ms_median": 83.0,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "38.csv",
+      "group": "anomalies",
+      "rows": 3303,
+      "n_columns": 45,
+      "duration_s": 33.019999999999996,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.389678955,
+      "gravity_mag_median": 9.806649396714807,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3758278,
+        24.3758843
+      ],
+      "lon_range": [
+        88.6321894,
+        88.6335682
+      ],
+      "annotation_rows": 2650,
+      "annotation_counts": {
+        "Pothole": 2650
+      },
+      "press_ms_median": 42.0,
+      "press_ms_max": 66.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "39.csv",
+      "group": "anomalies",
+      "rows": 2685,
+      "n_columns": 45,
+      "duration_s": 26.84,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.533690929,
+      "gravity_mag_median": 9.80664973721191,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3758249,
+        24.3758482
+      ],
+      "lon_range": [
+        88.6346373,
+        88.6370928
+      ],
+      "annotation_rows": 385,
+      "annotation_counts": {
+        "Bump": 385
+      },
+      "press_ms_median": 76.5,
+      "press_ms_max": 86.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "40.csv",
+      "group": "anomalies",
+      "rows": 1404,
+      "n_columns": 45,
+      "duration_s": 14.03,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.327170849,
+      "gravity_mag_median": 9.806649922230214,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3758106,
+        24.3758542
+      ],
+      "lon_range": [
+        88.6372808,
+        88.6376446
+      ],
+      "annotation_rows": 396,
+      "annotation_counts": {
+        "Bump": 396
+      },
+      "press_ms_median": 82.0,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "41.csv",
+      "group": "anomalies",
+      "rows": 2498,
+      "n_columns": 45,
+      "duration_s": 24.97,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.023409128,
+      "gravity_mag_median": 9.806649916849814,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3758584,
+        24.376384
+      ],
+      "lon_range": [
+        88.6419157,
+        88.6420255
+      ],
+      "annotation_rows": 1394,
+      "annotation_counts": {
+        "Bump": 1394
+      },
+      "press_ms_median": 85.5,
+      "press_ms_max": 116.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "42.csv",
+      "group": "anomalies",
+      "rows": 3412,
+      "n_columns": 45,
+      "duration_s": 34.11,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.659624577,
+      "gravity_mag_median": 9.806649959582824,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3768724,
+        24.3778752
+      ],
+      "lon_range": [
+        88.642652,
+        88.6434051
+      ],
+      "annotation_rows": 1668,
+      "annotation_counts": {
+        "Pothole": 1668
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 116.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "43.csv",
+      "group": "anomalies",
+      "rows": 1855,
+      "n_columns": 45,
+      "duration_s": 18.54,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.226650238,
+      "gravity_mag_median": 9.806649802950822,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3741372,
+        24.3749292
+      ],
+      "lon_range": [
+        88.6429644,
+        88.6429787
+      ],
+      "annotation_rows": 1373,
+      "annotation_counts": {
+        "Bump": 1373
+      },
+      "press_ms_median": 60.0,
+      "press_ms_max": 60.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "44.csv",
+      "group": "anomalies",
+      "rows": 5750,
+      "n_columns": 45,
+      "duration_s": 57.489999999999995,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.241585016,
+      "gravity_mag_median": 9.80664968156163,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3727956,
+        24.3739668
+      ],
+      "lon_range": [
+        88.6424539,
+        88.6429869
+      ],
+      "annotation_rows": 4795,
+      "annotation_counts": {
+        "Pothole": 4795
+      },
+      "press_ms_median": 65.5,
+      "press_ms_max": 84.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "45.csv",
+      "group": "anomalies",
+      "rows": 897,
+      "n_columns": 45,
+      "duration_s": 8.96,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.456233978,
+      "gravity_mag_median": 9.806649844827112,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3661713,
+        24.3663415
+      ],
+      "lon_range": [
+        88.6377362,
+        88.6378885
+      ],
+      "annotation_rows": 237,
+      "annotation_counts": {
+        "Pothole": 237
+      },
+      "press_ms_median": 81.0,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "46.csv",
+      "group": "anomalies",
+      "rows": 2454,
+      "n_columns": 45,
+      "duration_s": 24.53,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.986143112,
+      "gravity_mag_median": 9.806649831763174,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3651683,
+        24.3652175
+      ],
+      "lon_range": [
+        88.6671397,
+        88.6692015
+      ],
+      "annotation_rows": 474,
+      "annotation_counts": {
+        "Bump": 474
+      },
+      "press_ms_median": 36.0,
+      "press_ms_max": 48.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "47.csv",
+      "group": "anomalies",
+      "rows": 2454,
+      "n_columns": 45,
+      "duration_s": 24.53,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.986143112,
+      "gravity_mag_median": 9.806649831763174,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3651683,
+        24.3652175
+      ],
+      "lon_range": [
+        88.6671397,
+        88.6692015
+      ],
+      "annotation_rows": 474,
+      "annotation_counts": {
+        "Bump": 474
+      },
+      "press_ms_median": 36.0,
+      "press_ms_max": 48.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "48.csv",
+      "group": "anomalies",
+      "rows": 1767,
+      "n_columns": 45,
+      "duration_s": 17.66,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.564138889,
+      "gravity_mag_median": 9.806649742789848,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3653797,
+        24.3654264
+      ],
+      "lon_range": [
+        88.6746102,
+        88.6758238
+      ],
+      "annotation_rows": 422,
+      "annotation_counts": {
+        "Bump": 422
+      },
+      "press_ms_median": 97.0,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "50.csv",
+      "group": "anomalies",
+      "rows": 3347,
+      "n_columns": 45,
+      "duration_s": 33.459999999999994,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.763223648,
+      "gravity_mag_median": 9.80664953966791,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.365352,
+        24.365772
+      ],
+      "lon_range": [
+        88.721645,
+        88.7247858
+      ],
+      "annotation_rows": 1266,
+      "annotation_counts": {
+        "Bump": 1266
+      },
+      "press_ms_median": 72.0,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "51.csv",
+      "group": "anomalies",
+      "rows": 3612,
+      "n_columns": 45,
+      "duration_s": 36.11,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.254514217,
+      "gravity_mag_median": 9.806649756905546,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3677854,
+        24.3687965
+      ],
+      "lon_range": [
+        88.7490966,
+        88.7519882
+      ],
+      "annotation_rows": 1793,
+      "annotation_counts": {
+        "Bump": 702,
+        "Pothole": 1091
+      },
+      "press_ms_median": 88.0,
+      "press_ms_max": 102.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "52.csv",
+      "group": "anomalies",
+      "rows": 9115,
+      "n_columns": 45,
+      "duration_s": 91.14,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 11.77294493,
+      "gravity_mag_median": 9.806649719141927,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3666882,
+        24.3681395
+      ],
+      "lon_range": [
+        88.7535714,
+        88.7582747
+      ],
+      "annotation_rows": 4146,
+      "annotation_counts": {
+        "Bump": 3682,
+        "Pothole": 464
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 136.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "53.csv",
+      "group": "anomalies",
+      "rows": 1013,
+      "n_columns": 45,
+      "duration_s": 10.120000000000001,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.923262596,
+      "gravity_mag_median": 9.806649796965626,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3810673,
+        24.3812945
+      ],
+      "lon_range": [
+        88.768513,
+        88.7697931
+      ],
+      "annotation_rows": 220,
+      "annotation_counts": {
+        "Bump": 220
+      },
+      "press_ms_median": 90.0,
+      "press_ms_max": 97.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "54.csv",
+      "group": "anomalies",
+      "rows": 2914,
+      "n_columns": 45,
+      "duration_s": 29.13,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 10.96831226,
+      "gravity_mag_median": 9.806649504040495,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3721615,
+        24.3725714
+      ],
+      "lon_range": [
+        88.8362052,
+        88.8391551
+      ],
+      "annotation_rows": 862,
+      "annotation_counts": {
+        "Bump": 862
+      },
+      "press_ms_median": 58.0,
+      "press_ms_max": 105.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "55.csv",
+      "group": "anomalies",
+      "rows": 986,
+      "n_columns": 45,
+      "duration_s": 9.85,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 2.571237564086914,
+      "gravity_mag_median": 9.806649936875639,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3716917,
+        24.371875
+      ],
+      "lon_range": [
+        88.8391451,
+        88.8391606
+      ],
+      "annotation_rows": 456,
+      "annotation_counts": {
+        "Pothole": 456
+      },
+      "press_ms_median": 55.0,
+      "press_ms_max": 66.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "56.csv",
+      "group": "anomalies",
+      "rows": 2998,
+      "n_columns": 45,
+      "duration_s": 29.97,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 2.837361455,
+      "gravity_mag_median": 9.80664998580512,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3711675,
+        24.3715733
+      ],
+      "lon_range": [
+        88.8390119,
+        88.8391151
+      ],
+      "annotation_rows": 2117,
+      "annotation_counts": {
+        "Pothole": 606,
+        "Bump": 1511
+      },
+      "press_ms_median": 78.0,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "57.csv",
+      "group": "anomalies",
+      "rows": 1529,
+      "n_columns": 45,
+      "duration_s": 15.28,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.178423405,
+      "gravity_mag_median": 9.806649879237897,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3800728,
+        24.3806696
+      ],
+      "lon_range": [
+        88.5848383,
+        88.5850992
+      ],
+      "annotation_rows": 304,
+      "annotation_counts": {
+        "Pothole": 304
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "58.csv",
+      "group": "anomalies",
+      "rows": 5045,
+      "n_columns": 45,
+      "duration_s": 50.44,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.784090281,
+      "gravity_mag_median": 9.806649882821727,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3702225,
+        24.3711846
+      ],
+      "lon_range": [
+        88.617557,
+        88.6199931
+      ],
+      "annotation_rows": 2072,
+      "annotation_counts": {
+        "Bump": 2072
+      },
+      "press_ms_median": 85.5,
+      "press_ms_max": 115.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "59.csv",
+      "group": "anomalies",
+      "rows": 1120,
+      "n_columns": 45,
+      "duration_s": 11.19,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.368049383,
+      "gravity_mag_median": 9.806649843805461,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3875659,
+        24.3879918
+      ],
+      "lon_range": [
+        88.5952515,
+        88.5955109
+      ],
+      "annotation_rows": 483,
+      "annotation_counts": {
+        "Pothole": 483
+      },
+      "press_ms_median": 66.0,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "60.csv",
+      "group": "anomalies",
+      "rows": 2267,
+      "n_columns": 45,
+      "duration_s": 22.66,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.253406048,
+      "gravity_mag_median": 9.806649852289366,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4066406,
+        24.407171
+      ],
+      "lon_range": [
+        88.5229176,
+        88.5230905
+      ],
+      "annotation_rows": 684,
+      "annotation_counts": {
+        "Pothole": 684
+      },
+      "press_ms_median": 86.0,
+      "press_ms_max": 93.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "61.csv",
+      "group": "anomalies",
+      "rows": 2688,
+      "n_columns": 45,
+      "duration_s": 26.87,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.692672253,
+      "gravity_mag_median": 9.806649723546235,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4142317,
+        24.4159789
+      ],
+      "lon_range": [
+        88.5233361,
+        88.5235109
+      ],
+      "annotation_rows": 414,
+      "annotation_counts": {
+        "Pothole": 159,
+        "Bump": 255
+      },
+      "press_ms_median": 88.0,
+      "press_ms_max": 102.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "62.csv",
+      "group": "anomalies",
+      "rows": 3313,
+      "n_columns": 45,
+      "duration_s": 33.12,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000004726,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.00030184123151222455,
+      "accel_abs_max": 13.73330259,
+      "gravity_mag_median": 9.806649526223675,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4172282,
+        24.4179235
+      ],
+      "lon_range": [
+        88.5282737,
+        88.529371
+      ],
+      "annotation_rows": 1744,
+      "annotation_counts": {
+        "Bump": 1340,
+        "Pothole": 404
+      },
+      "press_ms_median": 81.0,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "63.csv",
+      "group": "anomalies",
+      "rows": 1885,
+      "n_columns": 45,
+      "duration_s": 18.84,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.91678071,
+      "gravity_mag_median": 9.806649784211226,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.41696,
+        24.4182092
+      ],
+      "lon_range": [
+        88.5236291,
+        88.5239397
+      ],
+      "annotation_rows": 1306,
+      "annotation_counts": {
+        "Pothole": 1306
+      },
+      "press_ms_median": 81.0,
+      "press_ms_max": 108.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "64.csv",
+      "group": "anomalies",
+      "rows": 1996,
+      "n_columns": 45,
+      "duration_s": 19.95,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.299686432,
+      "gravity_mag_median": 9.80664970499971,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.418273,
+        24.4183504
+      ],
+      "lon_range": [
+        88.5242154,
+        88.5249504
+      ],
+      "annotation_rows": 1033,
+      "annotation_counts": {
+        "Pothole": 1033
+      },
+      "press_ms_median": 88.5,
+      "press_ms_max": 98.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "65.csv",
+      "group": "anomalies",
+      "rows": 5569,
+      "n_columns": 45,
+      "duration_s": 55.68,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 9.305288076,
+      "gravity_mag_median": 9.80664959931316,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.431301,
+        24.4338002
+      ],
+      "lon_range": [
+        88.5335141,
+        88.5337899
+      ],
+      "annotation_rows": 2410,
+      "annotation_counts": {
+        "Pothole": 1693,
+        "Bump": 717
+      },
+      "press_ms_median": 66.0,
+      "press_ms_max": 186.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "66.csv",
+      "group": "anomalies",
+      "rows": 1280,
+      "n_columns": 45,
+      "duration_s": 12.790000000000001,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.068270922,
+      "gravity_mag_median": 9.806649781442934,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4356109,
+        24.4359155
+      ],
+      "lon_range": [
+        88.5351061,
+        88.535135
+      ],
+      "annotation_rows": 829,
+      "annotation_counts": {
+        "Bump": 829
+      },
+      "press_ms_median": 99.5,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "67.csv",
+      "group": "anomalies",
+      "rows": 799,
+      "n_columns": 45,
+      "duration_s": 7.98,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000000675,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.619042873,
+      "gravity_mag_median": 9.806649636926595,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4375808,
+        24.4379339
+      ],
+      "lon_range": [
+        88.5352736,
+        88.5353042
+      ],
+      "annotation_rows": 305,
+      "annotation_counts": {
+        "Bump": 305
+      },
+      "press_ms_median": 66.0,
+      "press_ms_max": 68.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "68.csv",
+      "group": "anomalies",
+      "rows": 2454,
+      "n_columns": 45,
+      "duration_s": 24.53,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.986143112,
+      "gravity_mag_median": 9.806649831763174,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3651683,
+        24.3652175
+      ],
+      "lon_range": [
+        88.6671397,
+        88.6692015
+      ],
+      "annotation_rows": 474,
+      "annotation_counts": {
+        "Bump": 474
+      },
+      "press_ms_median": 36.0,
+      "press_ms_max": 48.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "69.csv",
+      "group": "anomalies",
+      "rows": 783,
+      "n_columns": 45,
+      "duration_s": 7.82,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000000675,
+      "dt_max": 0.010000000000000675,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.237299204,
+      "gravity_mag_median": 9.806649280847372,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4003,
+        24.4010628
+      ],
+      "lon_range": [
+        88.578257,
+        88.5788126
+      ],
+      "annotation_rows": 376,
+      "annotation_counts": {
+        "Bump": 376
+      },
+      "press_ms_median": 34.0,
+      "press_ms_max": 66.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "70.csv",
+      "group": "anomalies",
+      "rows": 9551,
+      "n_columns": 45,
+      "duration_s": 95.5,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 10.92598152,
+      "gravity_mag_median": 9.806649494254037,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4022097,
+        24.4048971
+      ],
+      "lon_range": [
+        88.5798429,
+        88.5805124
+      ],
+      "annotation_rows": 5717,
+      "annotation_counts": {
+        "Bump": 2376,
+        "Pothole": 3341
+      },
+      "press_ms_median": 84.5,
+      "press_ms_max": 135.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "71.csv",
+      "group": "anomalies",
+      "rows": 2259,
+      "n_columns": 45,
+      "duration_s": 22.580000000000002,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.291175842,
+      "gravity_mag_median": 9.806649348790339,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4025381,
+        24.4034425
+      ],
+      "lon_range": [
+        88.5802569,
+        88.5803836
+      ],
+      "annotation_rows": 861,
+      "annotation_counts": {
+        "Bump": 708,
+        "Pothole": 153
+      },
+      "press_ms_median": 81.5,
+      "press_ms_max": 99.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "72.csv",
+      "group": "anomalies",
+      "rows": 3059,
+      "n_columns": 45,
+      "duration_s": 30.580000000000002,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.700016975,
+      "gravity_mag_median": 9.806649645193733,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4024436,
+        24.4034075
+      ],
+      "lon_range": [
+        88.5813801,
+        88.5855541
+      ],
+      "annotation_rows": 1173,
+      "annotation_counts": {
+        "Bump": 1173
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 118.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "73.csv",
+      "group": "anomalies",
+      "rows": 4555,
+      "n_columns": 45,
+      "duration_s": 45.54,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.110687733,
+      "gravity_mag_median": 9.806649702060383,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4231269,
+        24.4241168
+      ],
+      "lon_range": [
+        88.5659828,
+        88.5665907
+      ],
+      "annotation_rows": 2968,
+      "annotation_counts": {
+        "Bump": 2910,
+        "Pothole": 58
+      },
+      "press_ms_median": 72.0,
+      "press_ms_max": 116.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "74.csv",
+      "group": "anomalies",
+      "rows": 2737,
+      "n_columns": 45,
+      "duration_s": 27.36,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.94129467,
+      "gravity_mag_median": 9.806649661792655,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4449938,
+        24.4454931
+      ],
+      "lon_range": [
+        88.5562826,
+        88.557543
+      ],
+      "annotation_rows": 1915,
+      "annotation_counts": {
+        "Bump": 1915
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 117.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "76.csv",
+      "group": "anomalies",
+      "rows": 1845,
+      "n_columns": 45,
+      "duration_s": 18.44,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.455869913,
+      "gravity_mag_median": 9.806649606551806,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4535196,
+        24.4549943
+      ],
+      "lon_range": [
+        88.5366021,
+        88.5368543
+      ],
+      "annotation_rows": 542,
+      "annotation_counts": {
+        "Bump": 542
+      },
+      "press_ms_median": 99.0,
+      "press_ms_max": 120.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "77.csv",
+      "group": "anomalies",
+      "rows": 2894,
+      "n_columns": 45,
+      "duration_s": 28.93,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 13.18087196,
+      "gravity_mag_median": 9.8066496075532,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4627156,
+        24.4644955
+      ],
+      "lon_range": [
+        88.5326984,
+        88.5330339
+      ],
+      "annotation_rows": 1288,
+      "annotation_counts": {
+        "Bump": 1288
+      },
+      "press_ms_median": 79.5,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "78.csv",
+      "group": "anomalies",
+      "rows": 897,
+      "n_columns": 45,
+      "duration_s": 8.96,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.456233978,
+      "gravity_mag_median": 9.806649844827112,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3661713,
+        24.3663415
+      ],
+      "lon_range": [
+        88.6377362,
+        88.6378885
+      ],
+      "annotation_rows": 237,
+      "annotation_counts": {
+        "Pothole": 237
+      },
+      "press_ms_median": 81.0,
+      "press_ms_max": 83.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "79.csv",
+      "group": "anomalies",
+      "rows": 2454,
+      "n_columns": 45,
+      "duration_s": 24.53,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 3.986143112,
+      "gravity_mag_median": 9.806649831763174,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3651683,
+        24.3652175
+      ],
+      "lon_range": [
+        88.6671397,
+        88.6692015
+      ],
+      "annotation_rows": 474,
+      "annotation_counts": {
+        "Bump": 474
+      },
+      "press_ms_median": 36.0,
+      "press_ms_max": 48.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "80.csv",
+      "group": "anomalies",
+      "rows": 1713,
+      "n_columns": 45,
+      "duration_s": 17.12,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.80719614,
+      "gravity_mag_median": 9.806649788543767,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4684781,
+        24.4687076
+      ],
+      "lon_range": [
+        88.5317836,
+        88.5325075
+      ],
+      "annotation_rows": 757,
+      "annotation_counts": {
+        "Bump": 210,
+        "Pothole": 547
+      },
+      "press_ms_median": 83.0,
+      "press_ms_max": 131.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "81.csv",
+      "group": "anomalies",
+      "rows": 3083,
+      "n_columns": 45,
+      "duration_s": 30.82,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.082804918,
+      "gravity_mag_median": 9.806649743961385,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4610604,
+        24.4613934
+      ],
+      "lon_range": [
+        88.6132569,
+        88.6136578
+      ],
+      "annotation_rows": 2200,
+      "annotation_counts": {
+        "Bump": 2200
+      },
+      "press_ms_median": 91.5,
+      "press_ms_max": 101.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "82.csv",
+      "group": "anomalies",
+      "rows": 1100,
+      "n_columns": 45,
+      "duration_s": 10.99,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999999787,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 7.780390263,
+      "gravity_mag_median": 9.806649781232707,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3652599,
+        24.3657123
+      ],
+      "lon_range": [
+        88.8371691,
+        88.8373238
+      ],
+      "annotation_rows": 571,
+      "annotation_counts": {
+        "Bump": 571
+      },
+      "press_ms_median": 99.5,
+      "press_ms_max": 130.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "83.csv",
+      "group": "anomalies",
+      "rows": 1970,
+      "n_columns": 45,
+      "duration_s": 19.69,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.859473467,
+      "gravity_mag_median": 9.80664974011794,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.37039,
+        24.3710137
+      ],
+      "lon_range": [
+        88.722327,
+        88.7228662
+      ],
+      "annotation_rows": 839,
+      "annotation_counts": {
+        "Bump": 839
+      },
+      "press_ms_median": 59.5,
+      "press_ms_max": 67.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "84.csv",
+      "group": "anomalies",
+      "rows": 2248,
+      "n_columns": 45,
+      "duration_s": 22.47,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 9.280156612,
+      "gravity_mag_median": 9.806649264086726,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3951603,
+        24.3973973
+      ],
+      "lon_range": [
+        88.5727797,
+        88.5751843
+      ],
+      "annotation_rows": 909,
+      "annotation_counts": {
+        "Bump": 909
+      },
+      "press_ms_median": 57.5,
+      "press_ms_max": 111.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "85.csv",
+      "group": "anomalies",
+      "rows": 2910,
+      "n_columns": 45,
+      "duration_s": 29.09,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000001563,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.885442972,
+      "gravity_mag_median": 9.806649895402197,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3626381,
+        24.3632284
+      ],
+      "lon_range": [
+        88.6288452,
+        88.629028
+      ],
+      "annotation_rows": 1392,
+      "annotation_counts": {
+        "Bump": 327,
+        "Pothole": 1065
+      },
+      "press_ms_median": 59.5,
+      "press_ms_max": 118.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "86.csv",
+      "group": "anomalies",
+      "rows": 3247,
+      "n_columns": 45,
+      "duration_s": 32.459999999999994,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.596324682,
+      "gravity_mag_median": 9.806649801906849,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3633143,
+        24.3638023
+      ],
+      "lon_range": [
+        88.6287927,
+        88.6293562
+      ],
+      "annotation_rows": 2312,
+      "annotation_counts": {
+        "Pothole": 1941,
+        "Bump": 371
+      },
+      "press_ms_median": 80.0,
+      "press_ms_max": 97.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "88.csv",
+      "group": "anomalies",
+      "rows": 14851,
+      "n_columns": 45,
+      "duration_s": 148.5,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.21723484992981,
+      "gravity_mag_median": 9.806649728302734,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.51438,
+        24.5220307
+      ],
+      "lon_range": [
+        88.6195028,
+        88.6313374
+      ],
+      "annotation_rows": 251,
+      "annotation_counts": {
+        "Bump": 251
+      },
+      "press_ms_median": 108.5,
+      "press_ms_max": 116.0,
+      "annotation_gap_min_s": 0.009999999999999787
+    },
+    {
+      "file": "89.csv",
+      "group": "anomalies",
+      "rows": 24392,
+      "n_columns": 45,
+      "duration_s": 243.91,
+      "dt_median": 0.00999999999999801,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 21.10741233825684,
+      "gravity_mag_median": 9.806649184512334,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.5288595,
+        24.5318829
+      ],
+      "lon_range": [
+        88.5837041,
+        88.6043074
+      ],
+      "annotation_rows": 18360,
+      "annotation_counts": {
+        "Pothole": 3910,
+        "Bump": 14450
+      },
+      "press_ms_median": 77.0,
+      "press_ms_max": 131.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "90.csv",
+      "group": "anomalies",
+      "rows": 31687,
+      "n_columns": 45,
+      "duration_s": 316.86,
+      "dt_median": 0.009999999999990905,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000047748,
+      "dt_max": 0.010000000000047748,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 12.891191482543944,
+      "gravity_mag_median": 9.806649562933009,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.5314419,
+        24.5377831
+      ],
+      "lon_range": [
+        88.5721711,
+        88.5834882
+      ],
+      "annotation_rows": 15517,
+      "annotation_counts": {
+        "Bump": 9815,
+        "Pothole": 5702
+      },
+      "press_ms_median": 79.0,
+      "press_ms_max": 122.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "91.csv",
+      "group": "anomalies",
+      "rows": 19928,
+      "n_columns": 45,
+      "duration_s": 199.27,
+      "dt_median": 0.00999999999999801,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 13.581695556640623,
+      "gravity_mag_median": 9.80664956771331,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.5205333,
+        24.5355467
+      ],
+      "lon_range": [
+        88.5599212,
+        88.5712262
+      ],
+      "annotation_rows": 14240,
+      "annotation_counts": {
+        "Bump": 10520,
+        "Pothole": 3720
+      },
+      "press_ms_median": 67.0,
+      "press_ms_max": 100.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "92.csv",
+      "group": "anomalies",
+      "rows": 11141,
+      "n_columns": 45,
+      "duration_s": 111.39999999999999,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 5.173823356628418,
+      "gravity_mag_median": 9.80664954982694,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.507611,
+        24.5143097
+      ],
+      "lon_range": [
+        88.6283896,
+        88.636072
+      ],
+      "annotation_rows": 243,
+      "annotation_counts": {
+        "Bump": 243
+      },
+      "press_ms_median": 107.5,
+      "press_ms_max": 133.0,
+      "annotation_gap_min_s": 0.00999999999999801
+    },
+    {
+      "file": "93.csv",
+      "group": "anomalies",
+      "rows": 16478,
+      "n_columns": 45,
+      "duration_s": 164.77,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 10.28673505783081,
+      "gravity_mag_median": 9.806649694032942,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.5088399,
+        24.5201524
+      ],
+      "lon_range": [
+        88.5597285,
+        88.5658842
+      ],
+      "annotation_rows": 12135,
+      "annotation_counts": {
+        "Bump": 12135
+      },
+      "press_ms_median": 82.0,
+      "press_ms_max": 99.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "94.csv",
+      "group": "anomalies",
+      "rows": 8466,
+      "n_columns": 45,
+      "duration_s": 84.64999999999999,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 12.102041244506836,
+      "gravity_mag_median": 9.806649649415466,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.5025663,
+        24.5071206
+      ],
+      "lon_range": [
+        88.5673678,
+        88.5712878
+      ],
+      "annotation_rows": 5553,
+      "annotation_counts": {
+        "Pothole": 3438,
+        "Bump": 2115
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 134.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "95.csv",
+      "group": "anomalies",
+      "rows": 25985,
+      "n_columns": 45,
+      "duration_s": 259.84000000000003,
+      "dt_median": 0.00999999999999801,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000047748,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 17.05894708633423,
+      "gravity_mag_median": 9.806649760537942,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4800102,
+        24.4947997
+      ],
+      "lon_range": [
+        88.5762798,
+        88.5882011
+      ],
+      "annotation_rows": 11256,
+      "annotation_counts": {
+        "Pothole": 5930,
+        "Bump": 5326
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 133.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "96.csv",
+      "group": "anomalies",
+      "rows": 10070,
+      "n_columns": 45,
+      "duration_s": 100.69,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 16.444083213806152,
+      "gravity_mag_median": 9.806649598720487,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4735169,
+        24.478844
+      ],
+      "lon_range": [
+        88.5889493,
+        88.5925289
+      ],
+      "annotation_rows": 4593,
+      "annotation_counts": {
+        "Bump": 1867,
+        "Pothole": 2726
+      },
+      "press_ms_median": 100.0,
+      "press_ms_max": 123.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "97.csv",
+      "group": "anomalies",
+      "rows": 34557,
+      "n_columns": 45,
+      "duration_s": 345.56,
+      "dt_median": 0.009999999999990905,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000047748,
+      "dt_max": 0.010000000000047748,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 14.143490314483644,
+      "gravity_mag_median": 9.806649661992344,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4602368,
+        24.472793
+      ],
+      "lon_range": [
+        88.5930179,
+        88.5964038
+      ],
+      "annotation_rows": 31070,
+      "annotation_counts": {
+        "Bump": 11918,
+        "Pothole": 19152
+      },
+      "press_ms_median": 75.0,
+      "press_ms_max": 112.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "98.csv",
+      "group": "anomalies",
+      "rows": 29835,
+      "n_columns": 45,
+      "duration_s": 298.34000000000003,
+      "dt_median": 0.00999999999999801,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000047748,
+      "dt_max": 0.010000000000047748,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 10.233492374420166,
+      "gravity_mag_median": 9.806649834445267,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4523309,
+        24.4592745
+      ],
+      "lon_range": [
+        88.5963844,
+        88.6121729
+      ],
+      "annotation_rows": 9445,
+      "annotation_counts": {
+        "Bump": 8732,
+        "Pothole": 713
+      },
+      "press_ms_median": 83.5,
+      "press_ms_max": 124.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "100.csv",
+      "group": "anomalies",
+      "rows": 18752,
+      "n_columns": 45,
+      "duration_s": 187.51,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 10.88843321800232,
+      "gravity_mag_median": 9.806649721234344,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.4109785,
+        24.4353124
+      ],
+      "lon_range": [
+        88.6093584,
+        88.6108587
+      ],
+      "annotation_rows": 723,
+      "annotation_counts": {
+        "Bump": 723
+      },
+      "press_ms_median": 91.0,
+      "press_ms_max": 120.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "101.csv",
+      "group": "anomalies",
+      "rows": 31524,
+      "n_columns": 45,
+      "duration_s": 315.23,
+      "dt_median": 0.009999999999990905,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000047748,
+      "dt_max": 0.010000000000047748,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 16.00800132751465,
+      "gravity_mag_median": 9.806649791537403,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3849335,
+        24.4069796
+      ],
+      "lon_range": [
+        88.6162573,
+        88.6187359
+      ],
+      "annotation_rows": 16327,
+      "annotation_counts": {
+        "Bump": 8630,
+        "Pothole": 7697
+      },
+      "press_ms_median": 84.0,
+      "press_ms_max": 134.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "102.csv",
+      "group": "anomalies",
+      "rows": 23827,
+      "n_columns": 45,
+      "duration_s": 238.26,
+      "dt_median": 0.00999999999999801,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 8.227828025817871,
+      "gravity_mag_median": 9.806649791608285,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3800269,
+        24.381279
+      ],
+      "lon_range": [
+        88.61838,
+        88.6252623
+      ],
+      "annotation_rows": 15583,
+      "annotation_counts": {
+        "Pothole": 8953,
+        "Bump": 6630
+      },
+      "press_ms_median": 69.0,
+      "press_ms_max": 134.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "103.csv",
+      "group": "anomalies",
+      "rows": 13221,
+      "n_columns": 45,
+      "duration_s": 132.2,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 9.111527442932127,
+      "gravity_mag_median": 9.80664982628803,
+      "has_location": true,
+      "has_annotation": true,
+      "location_cols": [
+        "location_verticalAccuracy",
+        "location_longitude",
+        "location_latitude"
+      ],
+      "annotation_cols": [
+        "annotation_text",
+        "annotation_millisecond_press_duration"
+      ],
+      "location_rows_frac": 1.0,
+      "lat_range": [
+        24.3749917,
+        24.3786879
+      ],
+      "lon_range": [
+        88.6220264,
+        88.6247891
+      ],
+      "annotation_rows": 3578,
+      "annotation_counts": {
+        "Bump": 1299,
+        "Pothole": 2279
+      },
+      "press_ms_median": 98.0,
+      "press_ms_max": 134.0,
+      "annotation_gap_min_s": 0.009999999999990905
+    },
+    {
+      "file": "9 - Normal Road.csv",
+      "group": "normal",
+      "rows": 5214,
+      "n_columns": 40,
+      "duration_s": 52.129999999999995,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.561172485,
+      "gravity_mag_median": 9.806649921067802,
+      "has_location": false,
+      "has_annotation": false,
+      "location_cols": [],
+      "annotation_cols": []
+    },
+    {
+      "file": "37 - Normal Road.csv",
+      "group": "normal",
+      "rows": 3229,
+      "n_columns": 40,
+      "duration_s": 32.279999999999994,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000001563,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 2.946777225,
+      "gravity_mag_median": 9.806649937070077,
+      "has_location": false,
+      "has_annotation": false,
+      "location_cols": [],
+      "annotation_cols": []
+    },
+    {
+      "file": "49 - Normal Road.csv",
+      "group": "normal",
+      "rows": 6144,
+      "n_columns": 40,
+      "duration_s": 61.43,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.00999999999999801,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.197322369,
+      "gravity_mag_median": 9.806649658924668,
+      "has_location": false,
+      "has_annotation": false,
+      "location_cols": [],
+      "annotation_cols": []
+    },
+    {
+      "file": "75 - Normal Road.csv",
+      "group": "normal",
+      "rows": 7385,
+      "n_columns": 40,
+      "duration_s": 73.84,
+      "dt_median": 0.009999999999999787,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000005116,
+      "dt_max": 0.010000000000005116,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 4.268577576,
+      "gravity_mag_median": 9.806649842223324,
+      "has_location": false,
+      "has_annotation": false,
+      "location_cols": [],
+      "annotation_cols": []
+    },
+    {
+      "file": "87 - Normal Road.csv",
+      "group": "normal",
+      "rows": 22074,
+      "n_columns": 41,
+      "duration_s": 220.73000000000002,
+      "dt_median": 0.00999999999999801,
+      "dt_p01": 0.009999999999990905,
+      "dt_p99": 0.010000000000019327,
+      "dt_max": 0.010000000000019327,
+      "non_monotonic_steps": 0,
+      "accel_missing_frac": 0.0,
+      "accel_abs_max": 6.422924519,
+      "gravity_mag_median": 9.806649509644638,
+      "has_location": false,
+      "has_annotation": false,
+      "location_cols": [
+        "location_latitude"
+      ],
+      "annotation_cols": []
+    }
+  ]
+}
