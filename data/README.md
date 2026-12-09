@@ -16,10 +16,10 @@ Owner: Member 2 (Data and ML).
 |---|---|
 | Name | RoadSens-4M Dataset |
 | DOI | [10.6084/m9.figshare.30341143.v3](https://doi.org/10.6084/m9.figshare.30341143.v3) |
-| Paper | Scientific Data, [s41597-026-07072-y](https://www.nature.com/articles/s41597-026-07072-y). **The team has not read it yet**: the page needs a login. |
+| Paper | Scientific Data (2026), [s41597-026-07072-y](https://www.nature.com/articles/s41597-026-07072-y). Open access; the article itself is CC BY-NC-ND 4.0, so do not adapt its figures or text. |
 | Authors | Khandakar, A.; Michelson, D. G.; Golam Rabbani, S.; Bintay Shafi, F.; Ahamed, M. F.; Radwanur Rahman, K.; *et al.* |
-| Published | Figshare v3, 2026-02-24 |
-| **Licence** | **UNKNOWN.** The Figshare API returns `license: null` (checked 2026-12-09). Until a licence is confirmed, do **not** commit raw data, derived samples or trained models to the public repository. |
+| Published | First online 2025-10-14; v3 posted 2026-02-24 |
+| **Licence** | **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**, as shown on the Figshare page (checked 2026-12-09). The Figshare API's `license` field is empty, but the page is authoritative. Reuse, including commercial use and adaptation, is allowed **with attribution**: cite the dataset, link the licence and state the changes made. |
 | Geography | Rajshahi, Bangladesh (GPS lat ≈ 24.37–24.53, lon ≈ 88.53–88.84). **Not Mozambique.** |
 | Sensors | Smartphone recordings, Sensor Logger app format: accelerometer, gravity, gyroscope, orientation, magnetometer, barometer and GPS. Merged files also carry GIS elevation and weather columns. |
 
@@ -110,4 +110,6 @@ External or synthetic observations must never be presented as real Maputo road o
 
 ## Git policy
 
-Raw data, processed artefacts and trained models are excluded from Git by default (`.gitignore`). Only documentation, label mappings and approved small samples are committed. **Nothing derived from RoadSens-4M is committed until its licence is confirmed.**
+Raw data, processed artefacts and trained models are excluded from Git by default (`.gitignore`). Only documentation, label mappings and approved small samples are committed.
+
+RoadSens-4M is CC BY 4.0, so small derived files (the trained model, sample events) may be committed **with attribution**. Large raw and processed files stay out of Git for size reasons: download them with the steps above instead.

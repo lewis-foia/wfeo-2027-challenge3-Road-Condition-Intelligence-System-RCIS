@@ -150,7 +150,7 @@ Avoid ambiguous names such as `final.csv`, `test2.py`, `new_version.json` or `da
 - Preserve original file names of downloaded datasets where practical. Document every renamed, cleaned, filtered or transformed file in `data/README.md`.
 - Derived files name their source and content, e.g. `data/processed/roadsens4m_windows.npz`, `data/sample/sample_events.json`.
 - Raw and processed data are git-ignored and are **never** committed.
-- Check the dataset licence before committing anything derived from it. For RoadSens-4M this is pending a team decision: no data licence is stated, and the paper is CC BY-NC-ND 4.0.
+- Check the dataset licence before committing anything derived from it. RoadSens-4M is **CC BY 4.0**: derived files are allowed with attribution (see `data/README.md`).
 - External, local and synthetic data stay separate (`data_origin`), as defined in `docs/api_contract.md`.
 
 ---
@@ -161,7 +161,7 @@ Avoid ambiguous names such as `final.csv`, `test2.py`, `new_version.json` or `da
 - **Model artefacts:**
   - Training always writes `ml/models/road_condition_model.joblib` and its metadata `ml/models/road_condition_model.json`. The file name never changes; `MODEL_PATH` points to it.
   - The **metadata file is the single source of truth for `model_version`**. If `MODEL_VERSION` is set in `.env`, it must equal the metadata value, and the backend should read it with `ml.src.inference.get_model_info()`.
-  - The model is git-ignored until the team approves committing it (see the licence note in section 7). It will then be whitelisted in `.gitignore`.
+  - The dataset licence (CC BY 4.0) allows committing the model with attribution. It stays git-ignored until it is whitelisted in `.gitignore` with `!ml/models/road_condition_model.*`.
 - **Submission material:** the final video, team photo and final report PDF are uploaded to **Zealous**, not committed.
   - Raw recordings and drafts go in the team's shared drive.
   - `submission/` may only hold small source or link files.
@@ -198,7 +198,7 @@ git push origin --tags
 
 ## 12. Licence
 
-The repository licence is still to be agreed by the team. Until a `LICENSE` file is committed, all rights remain with the authors. Third-party data, including RoadSens-4M, keeps its own terms in every case.
+The repository licence is still to be agreed by the team. Until a `LICENSE` file is committed, all rights remain with the authors. Third-party data keeps its own terms in every case; RoadSens-4M is CC BY 4.0 and must be credited.
 
 ---
 
