@@ -1,0 +1,5 @@
+source_dataset,source_label,rcis_label,notes
+RoadSens-4M v3,Pothole,pothole,"annotation_text value; label persists over an interval of rows (median run ~4.8 s), not a single impact sample"
+RoadSens-4M v3,Bump,bump,"annotation_text value; label persists over an interval of rows (median run ~4.8 s), not a single impact sample"
+RoadSens-4M v3,,normal,"Empty annotation_text. The dataset's own anomaly_summary_statistics.csv counts these rows as 'Clean Road Rows'"
+RoadSens-4M v3,*,unknown,"Any other annotation_text string; excluded from training and reported in the audit"
