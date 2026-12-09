@@ -113,6 +113,17 @@ desktop.ini
 *.sublime-workspace
 *.code-workspace
 
+# ---- Video and audio ----
+# Submission material (video, narration) is uploaded to Zealous, not committed.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.wav
+
 # ---- Logs ----
 *.log
 logs/

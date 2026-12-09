@@ -1,0 +1,19 @@
+# Store text files with LF in the repository; check out with the platform's
+# native line endings (CRLF on Windows). See CONTRIBUTING.md, section 10.
+* text=auto
+
+# Files that must keep LF everywhere
+*.sh text eol=lf
+
+# Binary artefacts: never convert line endings or show text diffs
+*.joblib binary
+*.npz binary
+*.pkl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.mp4 binary
+*.mov binary
+*.zip binary
+*.rar binary
