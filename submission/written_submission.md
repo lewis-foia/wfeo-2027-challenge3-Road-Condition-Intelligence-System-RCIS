@@ -1,7 +1,7 @@
 # RCIS: Road Condition Intelligence System
 
 **WFEO Hackathon 2027 · Challenge 3: Smart, Digital and Data-Driven Transport**
-**Team:** [team name] · [names of all team members]
+**Team:** Way2Data · Leandro Tito Manjate, Lewis Foia, Laivo Casaco, Wilson Jarawani, Belvina Luísa
 **Tagline:** Everyday vehicles. Smarter road decisions.
 
 ## The problem
