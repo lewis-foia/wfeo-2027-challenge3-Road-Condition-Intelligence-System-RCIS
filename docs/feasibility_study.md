@@ -128,7 +128,31 @@ antenna, wiring/mounting); flagged so it can be replaced with a quote.
 
 ---
 
-## 7. Bill of Materials (per embedded unit, USD)
+## 7. Bill of Materials (per embedded unit)
+
+### 7.1 Sourced BOM (traceable, Base selection)
+
+Each line states quantity, unit price, currency, supplier link and access date. Links correspond to
+the **Base** selection; the Low/High columns in §7.2 map to the alternative suppliers listed in
+`docs/references.md` §4.2. Installed cost (landed + assembly) is in §8.
+
+| # | Item (role) | Qty | Unit price | Currency | Supplier (link) | Accessed |
+|---|---|---:|---:|---|---|---|
+| 1 | MCU/dev board — ESP32-S3-DevKitC-1U | 1 | 13.24 | USD | Mouser — https://www.mouser.com/en/ProductDetail/Espressif-Systems/ESP32-S3-DevKitC-1U-N16R8 | 2026-12-12 |
+| 2 | IMU — ICM-20948 (9-axis) | 1 | 6.23 | USD | Mouser (10+ price) — https://www.mouser.com/c/semiconductors/sensor-ics/imus-inertial-measurement-units/?sensor+type=9-axis | 2026-12-12 |
+| 3 | Cellular modem — SIM7600E (LTE) | 1 | 41.34 | USD | eBuy7 (budget channel) — https://www.ebuy7.com/sim7600e-sim7600e-h-sim7600e-h1c-4g-module-brand-new-original-smd-package.html | 2026-12-12 |
+| 4 | 4G/LTE antenna (SMA) | 1 | 2.75 | USD | Data Alliance — https://www.data-alliance.net/antenna-4g-lte-omni-directional-3dbi-outdoor-weatherproof-sma/ | 2026-12-12 |
+| 5 | GNSS antenna † | 1 | 2.75 | USD | Local allowance — quote pending | 2026-12-12 |
+| 6 | DC-DC buck converter 5 V (MINI560-class) | 1 | 2.18 | USD | Zpaxo — https://zpaxo.com/products/dc-dc-buck-step-down-power-supply-module-3a-5a-mini360-mini560-voltage-regulator | 2026-12-12 |
+| 7 | Fuse + reverse-polarity protection † | 1 | 1.50 | USD | Local allowance — quote pending | 2026-12-12 |
+| 8 | IP65 ABS enclosure (100×68×50 mm) | 1 | 6.99 | USD | Amazon — https://www.amazon.com/dp/B08396DLCK | 2026-12-12 |
+| 9 | Wiring, connectors, mounting † | 1 | 4.00 | USD | Local allowance — quote pending | 2026-12-12 |
+| | **Components subtotal (ex-works, Base)** | | **≈ 81** | USD | | |
+
+† = local allowance (defined in §6); replace with a quote. Installed cost per unit (landed components
++ assembly) is derived in §8.
+
+### 7.2 Scenario brackets (USD)
 
 | # | Component (role) | Low | Base | High |
 |---|---|---:|---:|---:|
@@ -161,7 +185,8 @@ with a current part (e.g. ICM-42688) after a short qualification test.
 
 **OPEX per unit (3 years)** — assumptions: telemetry ≈ ≤200 MB/vehicle/month; data at Vodacom
 ≈30.8 MZN/GB (Base/High) or Movitel promo ≈10 MZN/GB (Low); maintenance 8% of CAPEX/year; SIM
-one-off; shared platform/hosting USD 25/month ÷ 50 units.
+one-off; shared platform/hosting USD 25/month ÷ 50 units. The OPEX/unit column below **includes the
+10% OPEX contingency**.
 
 | Scenario | Data (3 yr) | Maintenance (3 yr) | SIM + hosting | OPEX/unit (3 yr) |
 |---|---:|---:|---:|---:|
@@ -177,8 +202,8 @@ one-off; shared platform/hosting USD 25/month ÷ 50 units.
 | Base | **≈ 264** | ≈ 7.3 | ≈ 8,200 | **≈ 14,300** |
 | High | **≈ 336** | ≈ 9.3 | ≈ 11,500 | **≈ 18,300** |
 
-\*60/40 mix of unit figures with 15% CAPEX and 10% OPEX contingency. Base case ≈ **MZN 913,000**
-for a 50-vehicle, 3-year pilot.
+\*50-unit figures = 50 × (installed CAPEX + 15% contingency) for CAPEX, plus 50 × OPEX/unit (which
+already includes the 10% OPEX contingency). Base case ≈ **MZN 914,000** for a 50-vehicle, 3-year pilot.
 
 For comparison, the **prototype itself costs ≈ USD 0 in hardware** — it runs on public data and
 software. This is the strongest affordability statement available in this sprint.

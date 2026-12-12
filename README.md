@@ -135,7 +135,7 @@ wfeo-2027-challenge3-Road-Condition-Intelligence-System-RCIS/
     └── test_integration.md           # Shared manual test record
 ```
 
-The submission material (final report, video and team photo) is uploaded to Zealous and is not stored in this repository.
+The final report is maintained in `submission/final_report/` and uploaded to Zealous together with the demo video and team photo. The video and photo are not stored in this repository.
 
 Do not commit large raw datasets, secrets, `.env` files, or unlicensed video/data. Keep the root README updated with exact run commands and live demo links. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
