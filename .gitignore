@@ -59,7 +59,9 @@ ml/models/*
 *.safetensors
 
 # Keep only explicitly approved small model artefacts.
-# Remove individual ignore rules if a model must be version-controlled.
+# Approved: the baseline model (~6 MB, CC BY 4.0 data; see CONTRIBUTING.md section 8).
+!ml/models/road_condition_model.joblib
+!ml/models/road_condition_model.json
 
 # ---- Datasets ----
 # Raw external datasets
