@@ -8,6 +8,31 @@ The system processes accelerometer data, classifies sensor windows,
 aggregates observations and presents road-condition information
 through a map-based dashboard.
 
+## Live Demo
+
+| | |
+|---|---|
+| **Dashboard** | https://rcis-frontend.wilsonjarawani469.workers.dev/ |
+| **API** | https://rcis-api.onrender.com/api/v1 |
+| **API documentation** | https://rcis-api.onrender.com/api/v1/docs |
+| **Health check** | https://rcis-api.onrender.com/api/v1/health |
+
+- The dashboard requires a login (roles: viewer, operator, administrator). A walkthrough is shown in
+  the submission video; demo access can be given on request.
+- The API runs on a free hosting tier that sleeps when idle. **The first request can take up to a
+  minute.**
+- Every marker carries its origin: `RECORDED DATA · EXTERNAL` is RoadSens-4M data from Rajshahi,
+  Bangladesh, shown at its real location (use "Go to data: Bangladesh"); `SIMULATED` markers in Maputo
+  are generated for demonstration and are not real road defects.
+- A model prediction is not a confirmed road defect. The model score is not a probability.
+
+Check the live API from the repository root (Python 3, no extra packages):
+
+```bash
+python scripts/api_smoke_test.py                       # health check, no login
+python scripts/api_smoke_test.py --email <your-account> # + data and role checks
+```
+
 ## Project Objectives
 
 - Process labelled vehicle sensor datasets.
@@ -137,6 +162,11 @@ wfeo-2027-challenge3-Road-Condition-Intelligence-System-RCIS/
 
 The final report is maintained in `submission/final_report/` and uploaded to Zealous together with the demo video and team photo. The video and photo are not stored in this repository.
 
+**Current state of this repository.** The ML pipeline, trained model, documentation, API test script
+(`scripts/api_smoke_test.py`) and demo-event generator (`simulator/make_demo_events.py`) are here. The
+deployed backend (FastAPI) and dashboard are maintained by Member 3 in a separate deployment repository
+and are not yet merged into `backend/` and `frontend/`; until then, use the live links above.
+
 Do not commit large raw datasets, secrets, `.env` files, or unlicensed video/data. Keep the root README updated with exact run commands and live demo links. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Local Setup
@@ -199,15 +229,25 @@ API:
 http://127.0.0.1:8000
 
 Interactive API documentation:
-http://127.0.0.1:8000/docs
+http://127.0.0.1:8000/api/v1/docs
 
 Health endpoint:
 http://127.0.0.1:8000/api/v1/health
+
+The backend code is not yet in this repository (see "Current state" above), so the steps in this section
+apply once it is merged. The live API is linked in **Live Demo**.
 
 ## Testing
 
 ```bash
 pytest
+```
+
+Test the live API (read-only; add `--write` with an operator account to also check that a re-sent event
+is reported as a duplicate and not stored twice):
+
+```bash
+python scripts/api_smoke_test.py --email <your-account>
 ```
 
 ## API
@@ -233,6 +273,23 @@ python -m ml.src.train      # writes ml/models/road_condition_model.joblib and m
 python -m ml.src.evaluate   # re-evaluates the saved model on its held-out sessions
 ```
 
+The trained model (`ml/models/road_condition_model.joblib`, saved with scikit-learn 1.8.0) is committed,
+so inference works without downloading the dataset. Full method: `docs/ml_data_methodology.md`.
+
+### Demo events
+
+`simulator/make_demo_events.py` builds JSON files of events, all scored by the trained model: replayed
+windows from held-out RoadSens-4M sessions (kept at their Bangladesh coordinates) and simulated Maputo
+drives along OpenStreetMap roads (marked `synthetic`). An operator imports them in the dashboard with
+"Queue events from a JSON file".
+
+```bash
+python -m simulator.make_demo_events roadsens --sessions 3
+python -m simulator.make_demo_events maputo --roads maputo_roads.geojson
+```
+
 ## Project Status
 
-Development in progress.
+Submitted to the WFEO Hackathon 2027 (Challenge 3) on 12 December 2026. Prototype maturity is about
+TRL 4: the full data → model → API → dashboard flow works on public and simulated data, but it has
+**not** been validated on Maputo roads.

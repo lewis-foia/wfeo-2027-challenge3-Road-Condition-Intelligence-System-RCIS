@@ -7,14 +7,12 @@
 | **Challenge** | WFEO Hackathon 2027 — Challenge 3 |
 | **Team roles** | M1 Architecture, UI/UX & Video · M2 Data & ML · M3 Backend & Offline Sync · M4 Feasibility, Costs & Final Report |
 | **Report owner** | Member 4 |
-| **Status** | **DRAFT** — real data where available; team-input placeholders marked `[PENDING — ...]` |
+| **Status** | Final, for submission (12 Dec 2026) |
 | **Cost basis** | USD primary, MZN indicative · **1 USD = 63.91 MZN** (Banco de Moçambique mean, 11 Dec 2026) |
 | **Submission** | Internal target Sat 12 Dec 2026 23:59 CAT · Official Sun 13 Dec 2026 01:59 CAT |
 
-> How to read this draft: every section is written with verified content we already hold. Items that
-> depend on other team members are tagged `[PENDING — M1/M2/M3: ...]` and listed in Appendix B so they
-> can be filled in and the document exported to PDF once the inputs arrive. Every factual claim and
-> price is traceable in `docs/references.md`.
+> Every factual claim and price is traceable in `docs/references.md`. Live prototype links are in
+> Appendix B.
 
 ---
 
@@ -75,7 +73,7 @@ always-online one.
 4. Display events and per-segment summaries on a Leaflet map with required OpenStreetMap attribution.
 5. Demonstrate an offline storage queue and idempotent batch synchronisation.
 6. Provide a basic fleet view of vibration events per vehicle (no mechanical diagnosis).
-7. Publish the dashboard (Vercel) and API (Render + Supabase Postgres) where feasible.
+7. Publish the dashboard (Cloudflare Workers) and API (Render + Supabase PostgreSQL). Both are live; see Appendix B.
 
 **Explicitly out of scope (and not claimed):** collecting a new Maputo sensor dataset this sprint;
 building/installing physical ESP32/IMU/GPS/GSM hardware; predicting specific mechanical faults;
@@ -106,8 +104,25 @@ sensor window ──► features ──► Random Forest ──► event (JSON)
                      GET /api/v1/events (filters) ──► Leaflet + OpenStreetMap dashboard
 ```
 
-`[PENDING — M1: architecture diagram (docs/architecture.png) and technical_design.md]`
-`[PENDING — M1/M3: deployed dashboard URL and API base URL]`
+![RCIS system architecture](../../docs/architecture.png)
+
+*Figure 1. RCIS architecture. Solid boxes are built and deployed; dashed boxes are proposed and not yet
+built or field-tested.*
+
+**Deployed components (12 Dec 2026):**
+
+| Component | Technology | Where |
+|---|---|---|
+| Dashboard | HTML/CSS/JavaScript, Leaflet, OpenStreetMap tiles | Cloudflare Workers: https://rcis-frontend.wilsonjarawani469.workers.dev/ |
+| API | Python, FastAPI, contract v1.0 (`docs/api_contract.md`) | Render: https://rcis-api.onrender.com/api/v1 (docs at `/api/v1/docs`) |
+| Database and login | PostgreSQL and Auth | Supabase |
+| Model | Random Forest `rf-baseline-0.1` (scikit-learn 1.8.0) | `ml/models/` in the repository |
+
+Beyond the contract, the API adds login with refresh tokens and password recovery, **role-based access**
+(viewer, operator, administrator) checked on every request, road-segment import and aggregation, a fleet
+summary, a dashboard summary, CSV reports and an audit log. CORS is restricted to the dashboard's origin.
+
+This section, together with §5–§8 and the API contract, forms the project's **technical design**.
 
 ---
 
@@ -116,9 +131,9 @@ sensor window ──► features ──► Random Forest ──► event (JSON)
 ### 5.1 Dataset and provenance
 
 The primary dataset is **RoadSens-4M v3** (DOI 10.6084/m9.figshare.30341143.v3), licensed
-**CC BY 4.0**, recorded in **Rajshahi, Bangladesh** — *not Mozambique*. It provides 103 driving
-sessions (102 usable), recorded on smartphones, with GPS and interval annotations for `normal`, `bump`
-and `pothole`. Of these, **13,037 one-second labelled windows** are used for modelling
+**CC BY 4.0**, recorded in **Rajshahi, Bangladesh** — *not Mozambique*. The files used contain **102 driving
+sessions** (660,291 sensor rows at 100 Hz, about 1.83 h), recorded on smartphones, with GPS and interval
+annotations for `normal`, `bump` and `pothole`. Of these, **13,037 one-second labelled windows** are used for modelling
 (normal 6,648; bump 4,088; pothole 2,301). Source files and the full audit are documented in
 `data/README.md`; raw data is never committed.
 
@@ -133,10 +148,13 @@ after harmonising axes, units, labels and sampling. It is not used in this sprin
 
 ### 5.2 Preprocessing and features
 
-Per one-second window and per axis, the pipeline extracts mean, standard deviation, RMS, minimum,
-maximum and peak-to-peak amplitude, plus a speed estimate from GPS displacement. Splits are **grouped
-strictly by recording session** — never random rows — to prevent data leakage between windows of the
-same drive.
+Each session is cut into one-second windows (0.5 s hop); a window is labelled only if one label covers
+more than half of it. For each of four channels (x, y, z and the magnitude), the pipeline extracts 17
+statistics (68 features): time-domain statistics (mean, standard deviation, RMS, minimum, maximum,
+peak-to-peak), shape statistics (kurtosis, skewness, jerk) and the share of spectral energy in five
+frequency bands. Inputs are **accelerometer only**: GPS and speed are kept for display, never used as
+features. Splits are **grouped strictly by recording session** — never random rows — to prevent data
+leakage between windows of the same drive.
 
 ### 5.3 Model and results
 
@@ -176,7 +194,9 @@ Confusion matrix (rows = reference label, columns = model prediction):
 interval labels and describe **Bangladesh data only**. They do **not** establish performance on Maputo
 roads and are reported with their limitations rather than hidden behind a single accuracy figure.
 
-`[PENDING — M2: docs/ml_data_methodology.md and final metric confirmation]`
+The full method, including the comparison with the dataset authors' 98% figure and why it is not
+comparable, is in `docs/ml_data_methodology.md`. All numbers above match `ml/reports/metrics.md` and
+`holdout_reeval.json`; the trained model is committed in `ml/models/` and passes `tests/test_ml.py`.
 
 ---
 
@@ -212,7 +232,28 @@ RCIS assumes intermittent connectivity. When the network is unavailable, events 
 queue; on reconnection they are sent as a batch and each `event_id` is de-duplicated server-side, so
 retries and overlapping batches do not create duplicates.
 
-`[PENDING — M3: live evidence/screenshots of the offline queue and batch sync, plus simulator logs]`
+**How it works in the prototype.** The browser plays the role of the vehicle unit, so the behaviour
+can be demonstrated without hardware:
+
+1. Each event gets a unique `event_id` (UUID) when it is created.
+2. Events are queued in the browser's local database (IndexedDB) and survive a page reload or sign-out.
+3. While there is no connection (real, or simulated with the "Simulate connectivity loss" switch), events
+   wait in the queue, marked `PENDING SYNC`.
+4. When the connection returns, the queue uploads in batches of up to 100 events to
+   `POST /api/v1/events/batch`. Failed uploads retry automatically after 5 s, doubling up to 5 minutes.
+5. The API answers per event: `created`, `duplicate` or `rejected` with a reason. Created and duplicate
+   events leave the queue; rejected events stay visible with the reason, for retry or discard.
+6. When the API cannot be reached, the dashboard keeps showing the last data it received, with the time
+   it was cached.
+
+Operators can also queue events from a JSON file, which is how recorded and simulated sessions are
+replayed (`simulator/make_demo_events.py`). `scripts/api_smoke_test.py --write` checks idempotency
+end-to-end: the same event sent twice must come back as `duplicate` and must not be stored twice.
+
+![Offline queue during a simulated connectivity loss](img/fig_offline_queue.jpg)
+
+*Figure 2. Simulated connectivity loss: three SIMULATED events wait in the queue (`PENDING SYNC`) and
+the status bar shows "SIMULATED connectivity loss · 3 pending". Live dashboard, 12 Dec 2026.*
 
 ---
 
@@ -223,7 +264,31 @@ licence requirement). It shows events on a map, per-segment summaries and a flee
 each item with its provenance (`RECORDED DATA`, `REFERENCE LABEL`, `MODEL PREDICTION`, `SIMULATED`).
 External (Bangladesh) coordinates stay in their original geography and are never plotted as Maputo.
 
-`[PENDING — M1: deployed dashboard URL and 2–3 screenshots (map, provenance labels, fleet view)]`
+**Live:** https://rcis-frontend.wilsonjarawani469.workers.dev/ (login required; shown in the
+submission video). Main features:
+
+- **Map:** events with provenance styling (solid: external recording; dashed: simulated), road segments
+  coloured by inspection priority, and "Go to data" buttons that jump to each region, so Bangladesh data
+  is shown in Bangladesh.
+- **Event details:** origin badge, `MODEL PREDICTION` with "model score (uncalibrated, not a probability
+  of damage)", `REFERENCE LABEL` shown separately, and "A prediction is not a confirmed road defect."
+- **Overview by data origin:** windows, potential anomalies, segments observed and segments that are a
+  priority for inspection (≥ 3 predicted anomalies from ≥ 2 sessions, ≥ 30% of the segment's
+  observations).
+- **Fleet view:** observations and last transmission per pseudonymous vehicle, labelled "Descriptive
+  only. No mechanical diagnosis."
+- **Filters and exports:** by origin, predicted class, vehicle, session, segment, sync state and time
+  (CAT); CSV export of events and segments.
+- **Access:** English and Portuguese, phone layout, and three roles (viewer, operator, administrator).
+
+![Event details with provenance labels](img/fig_event_detail.jpg)
+
+*Figure 3. Event details for a SIMULATED event: origin badge, no prediction attached, unavailable fields
+shown as "Unavailable" rather than invented.*
+
+![Dashboard on a phone, in Portuguese](img/fig_mobile_pt.jpg)
+
+*Figure 4. The same dashboard on a phone, in Portuguese.*
 
 ---
 
@@ -272,7 +337,9 @@ sensors — dominate the uncertainty.
   without fabricating pins; keep `reference_label` out of the feature vector.
 - **Replacement policy:** budget ~8%/year failure; swap the unit and RMA the modem.
 - **Security & privacy:** pseudonymous `vehicle_id`; no audio/video capture; coarse public-map
-  coordinates; credentials only in environment variables.
+  coordinates; credentials only in environment variables; role-based access checked by the API on every
+  request (viewers cannot send data; only administrators manage users and road segments), with an audit
+  log of administrative actions.
 
 ---
 
@@ -287,14 +354,15 @@ sensors — dominate the uncertainty.
   disruptions with road-condition alerts.
 - **OpenStreetMap / Leaflet attribution** is displayed on the dashboard (licence requirement).
 
-`[PENDING — M4: confirm ISO 14813-1 service-group mapping against the purchased standard]`
+*Note:* the ISO 14813-1 service-group mapping above is our proposal based on the standard's public
+description; the full text was not purchased during the sprint, so the mapping is not yet verified.
 
 ---
 
 ## 12. Inclusion, scalability and social impact
 
-- **Inclusion:** works on intermittent connectivity; a phone-based variant lowers the barrier versus a
-  dedicated device; it benefits the pedestrians and informal-transport users who dominate the historical
+- **Inclusion:** works on intermittent connectivity; the dashboard is available in **English and
+  Portuguese** and works on a phone; a phone-based variant lowers the barrier versus a dedicated device; it benefits the pedestrians and informal-transport users who dominate the historical
   2014 modal split.
 - **Scalability:** the marginal cost per vehicle is low and the backend is stateless and batch-based;
   adding vehicles is a data-ingestion concern, not new infrastructure.
@@ -376,22 +444,23 @@ operational validation in Mozambique). Model metrics are reproducible from `ml/r
 | Affordability & Sustainability (15%) | §9 costs, §10 maintenance, §14 |
 | Prototype Demonstration (10%) | §8 dashboard, §7 offline sync |
 
-## Appendix B — Placeholder tracker (team inputs)
+## Appendix B — Prototype access and verification
 
-| Tag | Owner | What is needed |
-|---|---|---|
-| `[PENDING — M1]` | M1 | `docs/architecture.png`, `docs/technical_design.md`, Vercel URL, 2–3 screenshots |
-| `[PENDING — M2]` | M2 | `docs/ml_data_methodology.md`, confirmation of final metrics |
-| `[PENDING — M3]` | M3 | Public API base URL (Render/Supabase), sample payloads, offline-sync evidence |
-| `[PENDING — M4]` | M4 | Confirm ISO 14813-1:2024 service-group mapping against the purchased standard |
+| Item | Link or value |
+|---|---|
+| Dashboard | https://rcis-frontend.wilsonjarawani469.workers.dev/ (login required; demo access on request) |
+| API base URL | https://rcis-api.onrender.com/api/v1 |
+| API documentation | https://rcis-api.onrender.com/api/v1/docs |
+| Health check | https://rcis-api.onrender.com/api/v1/health |
+| Source code | https://github.com/lewis-foia/wfeo-2027-challenge3-Road-Condition-Intelligence-System-RCIS |
 
-## Appendix C — Submission checklist (before PDF export)
+The API runs on a free hosting tier that sleeps when idle: the first request can take up to a minute.
 
-- [ ] All `[PENDING — ...]` placeholders replaced or explicitly justified.
-- [ ] Dashboard and API links open publicly (test in a private/incognito window).
-- [ ] BOM prices re-verified on the submission day; rate/date restated; any change noted in `references.md`.
-- [ ] OpenStreetMap attribution visible on the dashboard.
-- [ ] Metrics in the report match `ml/reports/metrics.md`.
-- [ ] Provenance labels visible in the dashboard (no external coordinates shown as Maputo).
-- [ ] Report exported to PDF; video ≤ 5:00 in English; team photo ready.
-- [ ] Uploaded to Zealous before Sat 12 Dec 2026 21:59 UTC (23:59 CAT).
+**Verify it yourself** (Python 3, no extra packages), from the repository root:
+
+```bash
+python scripts/api_smoke_test.py
+```
+
+Without a login it checks the health endpoint; with `--email <account>` it also checks data provenance
+and that each role can only do what it is allowed to do.
